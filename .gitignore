@@ -1,0 +1,5 @@
+volume/backups/**
+volume/conf/**
+volume/data/**
+volume/logs/**
+.idea
