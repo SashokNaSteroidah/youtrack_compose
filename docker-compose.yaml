@@ -6,7 +6,7 @@ services:
     networks:
       - youtrack
     ports:
-      - "8080:8080"
+      - "10800:8080"
     volumes:
       - ./volume/data:/opt/youtrack/data
       - ./volume/conf:/opt/youtrack/conf
