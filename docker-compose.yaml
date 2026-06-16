@@ -3,6 +3,8 @@ services:
     image: jetbrains/youtrack:2026.1.13757
     container_name: youtrack
     restart: always
+    networks:
+      - youtrack
     ports:
       - "8080:8080"
     volumes:
@@ -10,5 +12,10 @@ services:
       - ./volume/conf:/opt/youtrack/conf
       - ./volume/logs:/opt/youtrack/logs
       - ./volume/backups:/opt/youtrack/backups
+    labels:
+      logging: "true"
     environment:
       - TZ=Europe/Moscow
+
+networks:
+  youtrack:
